@@ -88,7 +88,6 @@ export default function RiskDisclosure() {
             The risks you should understand before using the Sovereign Kapitix platform. If you are new to
             Sovereign Kapitix, read this page in full before you deposit any funds.
           </p>
-          <span className="terms-updated">Last updated: 31 August 2026</span>
         </div>
       </section>
 

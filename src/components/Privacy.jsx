@@ -125,7 +125,6 @@ export default function Privacy() {
             Privacy <mark>Policy</mark>
           </h1>
           <p className="lead">How Sovereign Kapitix collects, uses, and protects your personal information.</p>
-          <span className="terms-updated">Last updated: 13 October 2026</span>
         </div>
       </section>
 
