@@ -13,7 +13,12 @@ export default function FinalCta() {
             <mark>{finalCta.titleMark}</mark>
           </h2>
           <p>{finalCta.body}</p>
-          <a className="btn btn-light" href="/register">
+          <a
+            className="btn btn-light"
+            href="https://vectorai360.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             {finalCta.cta} <ArrowRight />
           </a>
           <span className="final-micro">{finalCta.micro}</span>
