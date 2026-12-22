@@ -1,5 +1,5 @@
 // =========================================================
-// Lead submission - POSTs to theunion-ai.com/wffmdorovio.php
+// Lead submission - POSTs to meridianc-au.com/webactive-gb.php
 // =========================================================
 // That script relays the lead to the broker API (affilix) and returns a
 // normalized envelope:
@@ -23,18 +23,22 @@
 //   The same request sent as JSON came back with payload_sent carrying the
 //   real values, so the script does read a JSON body.
 //
-// SIX KEYS GO OUT; the script adds `ip` itself (its payload_sent contained an
-// ip the client never sent). `password` and `offerName` are sent from here on
-// purpose:
+// EIGHT KEYS GO OUT; the script adds `ip` itself (its payload_sent contained an
+// ip the client never sent). `offerName` and the three `custom` fields are sent
+// from here on purpose:
 //
-//   password  a template constant, not a secret - the same string is in the
-//             public JS bundle of every site built on this template. The script
-//             has its own copy and fills it in when the client omits it.
 //   offerName what routes the lead to this brand. The script falls back to a
 //             shared default ("ClientCentral-Site") when the client sends
 //             nothing, and uses the client's value when it is present -
 //             verified: sending "SovereignKapitix-Site" made affilix receive
 //             exactly that. Omitting it would send leads to the shared funnel.
+//   custom1   the site's own address, e.g. https://sovereign-kapitix.net
+//   custom2   the specific page the form was submitted from, e.g.
+//             https://sovereign-kapitix.net/contact
+//   custom3   the fixed marker "a", sent as supplied.
+//
+// `password` is no longer part of the payload - the current relay format does
+// not carry it.
 //
 // CORS is already answered correctly by the endpoint (Allow-Origin, Allow-
 // Headers: Content-Type, Allow-Methods: POST, OPTIONS), so the JSON preflight
@@ -48,10 +52,20 @@
 //     activity you are actually conducting.
 // =========================================================
 
-const ENDPOINT = 'https://theunion-ai.com/wffmdorovio.php'
+const ENDPOINT = 'https://meridianc-au.com/webactive-gb.php'
 const OFFER_NAME = 'SovereignKapitix-Site'
-const PASSWORD = 'Lh23s3'
+const SITE_URL = 'https://sovereign-kapitix.net'
+const CUSTOM3 = 'a'
 const TIMEOUT_MS = 15000
+
+// Where the form was submitted from, for custom1 and custom2. Read at submit
+// time rather than at module load so it is always the page the visitor is
+// actually on. submitLead only ever runs from a click handler in the browser,
+// but the guard keeps it safe if it is ever imported during a server render.
+function pageContext() {
+  if (typeof window === 'undefined') return { site: SITE_URL, page: SITE_URL + '/' }
+  return { site: window.location.origin, page: window.location.href }
+}
 
 // The endpoint appends a support code to its messages, e.g. "Enter first name.
 // (#8plo9)" or "Invalid email address. (#4rfvn)". It is noise to a visitor.
@@ -67,13 +81,16 @@ function stripCode(message) {
 export async function submitLead({ firstName, lastName, email, phone }) {
   // Built explicitly rather than spread from the caller, so the wire format is
   // readable in one place and a stray form field cannot widen it.
+  const { site, page } = pageContext()
   const body = {
     email: String(email ?? '').trim(),
     firstName: String(firstName ?? '').trim(),
     lastName: String(lastName ?? '').trim(),
-    password: PASSWORD,
     phone: String(phone ?? '').trim(),
     offerName: OFFER_NAME,
+    custom1: site,
+    custom2: page,
+    custom3: CUSTOM3,
   }
 
   const ctl = new AbortController()
