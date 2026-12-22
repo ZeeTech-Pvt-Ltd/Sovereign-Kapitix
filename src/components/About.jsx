@@ -14,7 +14,7 @@ const platformCards = [
   },
   {
     icon: 'clock',
-    title: 'Markets Around the Clock',
+    title: 'Markets Around The Clock',
     text: 'Crypto never closes, so the platform keeps working through the night and across weekends.',
   },
   {
@@ -24,7 +24,7 @@ const platformCards = [
   },
   {
     icon: 'user',
-    title: 'Manual or Automated',
+    title: 'Manual Or Automated',
     text: 'Switch between hands-free automation and placing your own trades whenever you prefer.',
   },
   {
@@ -99,7 +99,7 @@ export default function About() {
           <div className="about-hero-copy reveal">
             <span className="eyebrow">About Sovereign Kapitix</span>
             <h1 className="h1">
-              Automated trading, <mark>without the complexity</mark>
+              Automated Trading, <mark>Without The Complexity</mark>
             </h1>
             <p className="lead">
               Sovereign Kapitix studies the market around the clock and turns what it finds into clear, actionable
@@ -141,7 +141,7 @@ export default function About() {
           h3s are the first headings after the page h1 and the outline jumps a
           level. Visually hidden rather than omitted. */}
       <section className="about-cards">
-        <h2 className="sr-only">Platform capabilities</h2>
+        <h2 className="sr-only">Platform Capabilities</h2>
         <div className="container about-cards-grid">
           {platformCards.map((c) => (
             <article className="about-pillar reveal" key={c.title}>
@@ -158,7 +158,7 @@ export default function About() {
         <div className="container">
           <div className="section-head reveal">
             <span className="eyebrow">What Sets Us Apart</span>
-            <h2 className="h2">Technology, safety, and personal guidance</h2>
+            <h2 className="h2">Technology, Safety, And Personal Guidance</h2>
             <p className="lead">
               Our platform pairs automated market analysis with human support - so you never have to make decisions alone.
             </p>
@@ -181,7 +181,7 @@ export default function About() {
         <div className="container">
           <div className="section-head reveal">
             <span className="eyebrow">Our Mission</span>
-            <h2 className="h2">What we believe and why we built Sovereign Kapitix</h2>
+            <h2 className="h2">What We Believe And Why We Built Sovereign Kapitix</h2>
           </div>
 
           <div className="about-mission">
@@ -204,7 +204,7 @@ export default function About() {
         <div className="container">
           <div className="section-head reveal">
             <span className="eyebrow">Security & Data Protection</span>
-            <h2 className="h2">Built on a safer trading experience</h2>
+            <h2 className="h2">Built On A Safer Trading Experience</h2>
             <p className="lead">We apply a range of security and data-protection measures designed to support safer trading.</p>
             <div className="about-badges">
               {badges.map((b) => (
@@ -226,8 +226,8 @@ export default function About() {
       </section>
 
       <CtaBanner
-        eyebrow="Ready to begin?"
-        title="Put automated trading to work"
+        eyebrow="Ready To Begin?"
+        title="Put Automated Trading To Work"
         text="Create your Sovereign Kapitix account in about two minutes and let AI-driven strategies trade around the clock - with support available 24/5."
         cta="Register Now"
       />
