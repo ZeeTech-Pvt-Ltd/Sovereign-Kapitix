@@ -879,7 +879,9 @@ html.js .reveal[data-revealed] { opacity: 1; transform: none; }
    row full on a wide screen and drops to four, then two, as it narrows, with
    no breakpoint to maintain. */
 .flow-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 22px; }
-.flow-grid-3 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+/* The six how-it-works steps sit three across, two rows. auto-fit was giving
+   four across and leaving two orphans on the second row. */
+.flow-grid-3 { grid-template-columns: repeat(3, 1fr); }
 .flow-step {
   position: relative;
   background: #fff; border: 1px solid var(--line);
@@ -936,6 +938,7 @@ html.js .reveal[data-revealed] { opacity: 1; transform: none; }
 /* ---------- Responsive ---------- */
 @media (max-width: 1024px) {
   .split-two, .reg-grid { grid-template-columns: 1fr; gap: 34px; }
+  .flow-grid-3 { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 640px) {
   .flow-grid, .flow-grid-3, .modes-grid { grid-template-columns: 1fr; }
