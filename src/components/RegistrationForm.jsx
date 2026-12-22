@@ -43,7 +43,10 @@ export default function RegistrationForm() {
   const [errors, setErrors] = useState({})
   const [message, setMessage] = useState({ kind: '', text: '' })
   const [processing, setProcessing] = useState(false)
-  const [agreed, setAgreed] = useState(false)
+  // Ticked by default, by the operator's instruction (2026-12-22). The visitor
+  // can still untick it - the submit check below stays, so an unticked box
+  // blocks the form exactly as before.
+  const [agreed, setAgreed] = useState(true)
   const { country, phone, setPhone, onCountryChange, phoneE164 } = usePhoneField()
   const formRef = useRef(null)
 
@@ -101,9 +104,8 @@ export default function RegistrationForm() {
     setErrors(nextErrors)
     setMessage({ kind: '', text: '' })
     if (Object.keys(nextErrors).length) return
-    // Contact consent is required, not assumed. The account manager calls every
-    // new sign-up, so this is the assertion that makes that lawful; the form
-    // will not submit without it, and it is never pre-ticked.
+    // Contact consent is required. The box starts ticked (operator's call), but
+    // the visitor can untick it, and an unticked box still blocks the submit.
     if (!agreed) {
       setMessage({ kind: 'err', text: 'Please tick the consent box so we can contact you about your account.' })
       return
