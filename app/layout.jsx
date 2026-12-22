@@ -82,8 +82,9 @@ gtag('config', '${GA_ID}');`,
 
       <body>
         <RouteEffects />
+        <a className="skip-link" href="#main">Skip to content</a>
         <Header />
-        <main>{children}</main>
+        <main id="main">{children}</main>
         <Footer />
       </body>
     </html>

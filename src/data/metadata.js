@@ -45,7 +45,9 @@ export function buildMetadata(route) {
   const metadata = {
     title: conf.title,
     description: conf.description,
-    robots: conf.robots,
+    // Next injects <meta name="robots" content="noindex"> for the not-found
+    // route. Setting robots here as well produced two robots tags on every 404.
+    ...(route === '404' ? {} : { robots: conf.robots }),
     openGraph: {
       siteName: 'Sovereign Kapitix',
       title: conf.title,

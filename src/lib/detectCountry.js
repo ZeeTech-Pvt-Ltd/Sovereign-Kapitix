@@ -7,49 +7,110 @@
 // is swallowed - if nothing resolves, the caller keeps its own default.
 //
 // Order of preference:
-//   1. IP geolocation   - where the visitor actually is.
-//   2. navigator.language - the region subtag of "en-AU" is AU. No network.
+//   1. The browser's time zone - "Australia/Sydney" is AU. No network at all.
+//   2. navigator.language   - the region subtag of "en-AU" is AU. No network.
 //
-// PRIVACY NOTE: step 1 makes one third-party request on page load. No form
-// data is sent - the service sees only the IP address the request came from -
-// but it is still a third-party call from a page whose forms are otherwise
-// fully local. To drop it entirely, empty IP_ENDPOINTS below and detection
-// falls back to the browser's own language setting, with no network at all.
+// This used to call ipinfo.io (and two keyless fallbacks) for an IP lookup.
+// Removed by the operator's instruction: the phone field pre-selection is not
+// worth handing a third party the visitor's IP, and the privacy policy did not
+// name the service. Nothing in this file touches the network now.
 //
 // Must be called from an effect, never during render: the prerender runs
-// renderToString in Node (no fetch, no navigator) and the baked HTML has to
-// match the client's first render.
+// renderToString in Node (no navigator) and the baked HTML has to match the
+// client's first render.
 // =========================================================
 
-const TIMEOUT_MS = 2500
+// Time zones whose country is unambiguous. The same zone name can be shared by
+// several countries (Europe/London is also used on some islands), so only
+// exact, single-country names are listed here.
+const TZ_COUNTRY = {
+  'Pacific/Auckland': 'NZ',
+  'Pacific/Chatham': 'NZ',
+  'Pacific/Fiji': 'FJ',
+  'Pacific/Port_Moresby': 'PG',
+  'Europe/London': 'GB',
+  'Europe/Dublin': 'IE',
+  'Europe/Lisbon': 'PT',
+  'Europe/Madrid': 'ES',
+  'Europe/Paris': 'FR',
+  'Europe/Berlin': 'DE',
+  'Europe/Amsterdam': 'NL',
+  'Europe/Brussels': 'BE',
+  'Europe/Zurich': 'CH',
+  'Europe/Vienna': 'AT',
+  'Europe/Rome': 'IT',
+  'Europe/Stockholm': 'SE',
+  'Europe/Oslo': 'NO',
+  'Europe/Copenhagen': 'DK',
+  'Europe/Helsinki': 'FI',
+  'Europe/Warsaw': 'PL',
+  'Europe/Prague': 'CZ',
+  'Europe/Budapest': 'HU',
+  'Europe/Bucharest': 'RO',
+  'Europe/Athens': 'GR',
+  'Europe/Kyiv': 'UA',
+  'Europe/Moscow': 'RU',
+  'Europe/Istanbul': 'TR',
+  'Asia/Jerusalem': 'IL',
+  'Asia/Dubai': 'AE',
+  'Asia/Riyadh': 'SA',
+  'Asia/Karachi': 'PK',
+  'Asia/Kolkata': 'IN',
+  'Asia/Calcutta': 'IN',
+  'Asia/Dhaka': 'BD',
+  'Asia/Kathmandu': 'NP',
+  'Asia/Colombo': 'LK',
+  'Asia/Bangkok': 'TH',
+  'Asia/Jakarta': 'ID',
+  'Asia/Ho_Chi_Minh': 'VN',
+  'Asia/Singapore': 'SG',
+  'Asia/Kuala_Lumpur': 'MY',
+  'Asia/Manila': 'PH',
+  'Asia/Hong_Kong': 'HK',
+  'Asia/Shanghai': 'CN',
+  'Asia/Taipei': 'TW',
+  'Asia/Seoul': 'KR',
+  'Asia/Tokyo': 'JP',
+  'Africa/Cairo': 'EG',
+  'Africa/Johannesburg': 'ZA',
+  'Africa/Lagos': 'NG',
+  'Africa/Nairobi': 'KE',
+  'Africa/Accra': 'GH',
+  'Africa/Casablanca': 'MA',
+  'America/Toronto': 'CA',
+  'America/Vancouver': 'CA',
+  'America/Edmonton': 'CA',
+  'America/Winnipeg': 'CA',
+  'America/Halifax': 'CA',
+  'America/St_Johns': 'CA',
+  'America/New_York': 'US',
+  'America/Chicago': 'US',
+  'America/Denver': 'US',
+  'America/Phoenix': 'US',
+  'America/Los_Angeles': 'US',
+  'America/Anchorage': 'US',
+  'America/Honolulu': 'US',
+  'America/Mexico_City': 'MX',
+  'America/Bogota': 'CO',
+  'America/Lima': 'PE',
+  'America/Santiago': 'CL',
+  'America/Sao_Paulo': 'BR',
+  'America/Argentina/Buenos_Aires': 'AR',
+  'America/Caracas': 'VE',
+  'America/Panama': 'PA',
+  'America/Guatemala': 'GT',
+}
 
-// Tried in order, first hit wins. ipinfo.io is the one signup-form.html already
-// uses (same token); the other two are keyless fallbacks so a rate-limited or
-// rotated token degrades instead of silently dropping back to the default.
-const IP_ENDPOINTS = [
-  'https://ipinfo.io/json?token=5a8c00f1abba8d',
-  'https://ipwho.is/',
-  'https://ipapi.co/json/',
-]
-
-async function fromIp() {
-  for (const url of IP_ENDPOINTS) {
-    const ctl = new AbortController()
-    const timer = setTimeout(() => ctl.abort(), TIMEOUT_MS)
-    try {
-      const res = await fetch(url, { signal: ctl.signal, headers: { Accept: 'application/json' } })
-      if (!res.ok) continue
-      const data = await res.json()
-      // ipinfo.io answers with `country`, the other two with `country_code`.
-      const code = data?.country_code ?? data?.country
-      if (code) return String(code).toUpperCase()
-    } catch {
-      // Timeout, offline, blocked, CORS, rate limited - try the next endpoint.
-    } finally {
-      clearTimeout(timer)
-    }
+function fromTimezone() {
+  try {
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone
+    if (!tz) return null
+    // Every Australian state and territory zone is Australian.
+    if (tz.startsWith('Australia/')) return 'AU'
+    return TZ_COUNTRY[tz] ?? null
+  } catch {
+    return null
   }
-  return null
 }
 
 function fromLanguage() {
@@ -67,6 +128,6 @@ function fromLanguage() {
  * list - a code we do not carry is no more useful than no code at all.
  */
 export async function detectCountry() {
-  if (typeof window === 'undefined' || typeof fetch !== 'function') return null
-  return (await fromIp()) ?? fromLanguage()
+  if (typeof window === 'undefined') return null
+  return fromTimezone() ?? fromLanguage()
 }

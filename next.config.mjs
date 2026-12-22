@@ -4,6 +4,47 @@ const nextConfig = {
   // only render-blocking request on every page, and the whole of the network
   // dependency chain the PageSpeed report flagged.
   experimental: { inlineCss: true },
+
+  // Security headers. HSTS is already sent by Vercel; these are the ones that
+  // were missing from every response.
+  //
+  // The CSP has to allow the things the page actually loads:
+  //   - 'unsafe-inline' in script-src: Next.js ships its RSC payload and the
+  //     gtag config as inline scripts, and there is no nonce pipeline here.
+  //   - 'unsafe-inline' in style-src: the stylesheet is inlined into the HTML
+  //     (see inlineCss above) and components set inline style attributes.
+  //   - googletagmanager / google-analytics: GA4 (G-2K32GJQKWT).
+  //   - flagcdn.com: the country flags in the phone field.
+  //   - meridianc-au.com: the lead form's POST.
+  async headers() {
+    const csp = [
+      "default-src 'self'",
+      "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com",
+      "style-src 'self' 'unsafe-inline'",
+      "img-src 'self' data: https://flagcdn.com https://www.googletagmanager.com https://*.google-analytics.com",
+      "font-src 'self' data:",
+      "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://region1.google-analytics.com https://www.googletagmanager.com https://meridianc-au.com",
+      "frame-ancestors 'none'",
+      "base-uri 'self'",
+      "form-action 'self' https://meridianc-au.com",
+      'upgrade-insecure-requests',
+    ].join('; ')
+
+    return [
+      {
+        source: '/:path*',
+        headers: [
+          { key: 'Content-Security-Policy', value: csp },
+          { key: 'X-Content-Type-Options', value: 'nosniff' },
+          { key: 'X-Frame-Options', value: 'DENY' },
+          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+          { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
+        ],
+      },
+    ]
+  },
+
+
   // The redirects below are the six that lived in vercel.json, moved here so
   // they sit next to the routes they describe and are exercised by `next dev`
   // and `next start` rather than only on Vercel.

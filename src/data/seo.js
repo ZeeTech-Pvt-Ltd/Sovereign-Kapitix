@@ -167,7 +167,7 @@ export const seo = {
   'how-it-works': {
     title: 'How Sovereign Kapitix Works: AI Trading Step by Step',
     description:
-      `See how Sovereign Kapitix works: sign up, verify, test the free demo, fund from ${MIN_DEPOSIT}, set risk limits and trade with AI signals manually or automatically.`,
+      `See how Sovereign Kapitix works: sign up, verify, test the demo, fund from ${MIN_DEPOSIT}, set risk limits and trade with AI signals manually or automatically.`,
     keywords:
       'how does Sovereign Kapitix work, Sovereign Kapitix sign up, Sovereign Kapitix demo account, how AI trading works, how to start AI trading in Australia, AI trading signals explained',
     canonical: `${SITE}/how-it-works`,
@@ -203,7 +203,7 @@ export const seo = {
   'sovereign-kapitix-review': {
     title: 'Sovereign Kapitix Review 2026: Is It Legit? Fees & Risks',
     description:
-      `Honest Sovereign Kapitix review for Australians: how it works, ${MIN_DEPOSIT} minimum deposit, fees, supported assets, safety checks, pros and cons, and who it suits.`,
+      `Honest Sovereign Kapitix review for Australians: how it works, ${MIN_DEPOSIT} minimum deposit, fees, supported assets, safety checks, pros and cons, who it suits.`,
     keywords:
       'Sovereign Kapitix review, is Sovereign Kapitix legit, Sovereign Kapitix scam or legit, is Sovereign Kapitix safe, Sovereign Kapitix minimum deposit, Sovereign Kapitix fees, Sovereign Kapitix Australia',
     canonical: `${SITE}/sovereign-kapitix-review`,

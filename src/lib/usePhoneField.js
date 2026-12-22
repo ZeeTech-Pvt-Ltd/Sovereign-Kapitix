@@ -13,7 +13,7 @@ import { toE164 } from './phoneFormat.js'
 // =========================================================
 
 /**
- * @param {string} defaultCountry ISO 3166-1 alpha-2, used until the IP lookup
+ * @param {string} defaultCountry ISO 3166-1 alpha-2, used until the timezone check
  *   resolves (or forever, if it fails). This value is what the static
  *   prerender bakes in, so it must stay the argument-less default at build
  *   time - see the effect below.
@@ -30,12 +30,12 @@ export function usePhoneField(defaultCountry = 'AU') {
   const [country, setCountry] = useState(defaultCountry)
   const [phone, setPhone] = useState('')
 
-  // Once the visitor picks a country themselves, the IP guess must not
+  // Once the visitor picks a country themselves, the timezone guess must not
   // overwrite it - it resolves a moment after mount and would otherwise yank
   // the flag back out from under them.
   const pickedCountry = useRef(false)
 
-  // Pre-select the country from the visitor's IP. Runs only in the browser,
+  // Pre-select the country from the visitor's time zone. Runs only in the browser,
   // after hydration, so the prerendered HTML (always the default) still
   // matches the client's first render. Any failure leaves the default alone,
   // and a code the picker does not carry is discarded.

@@ -17,8 +17,8 @@ const nameRe = /^(?!.*(?:tg|telegram|traffic|bot))[^@\d]{2,20}$/i
 const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/
 
 const fields = {
-  first_name: { label: 'First Name', type: 'text', placeholder: 'Jorden', autocomplete: 'given-name', error: 'Please enter a valid first name.' },
-  last_name: { label: 'Last Name', type: 'text', placeholder: 'Clarke', autocomplete: 'family-name', error: 'Please enter a valid last name.' },
+  firstName: { label: 'First Name', type: 'text', placeholder: 'Jorden', autocomplete: 'given-name', error: 'Please enter a valid first name.' },
+  lastName: { label: 'Last Name', type: 'text', placeholder: 'Clarke', autocomplete: 'family-name', error: 'Please enter a valid last name.' },
   email: { label: 'Email', type: 'email', placeholder: 'jorden@gmail.com', autocomplete: 'email', error: 'Please enter a valid email address.' },
   phone: { label: 'Phone', type: 'tel', placeholder: 'Enter your Phone Number', autocomplete: 'tel', error: 'Please enter a valid phone number.' },
 }
@@ -86,6 +86,13 @@ export default function RegistrationForm() {
   const handleSubmit = async (e) => {
     e.preventDefault()
     const data = new FormData(e.target)
+    // Honeypot: a real visitor never sees or fills this field. A bot that
+    // fills every input trips it, gets the ordinary confirmation, and the
+    // lead is never sent.
+    if (String(data.get('company') ?? '').trim()) {
+      router.push('/thank-you')
+      return
+    }
     const nextErrors = {}
     for (const [name, field] of Object.entries(fields)) {
       const error = validate(field, data.get(name) ?? '')
@@ -111,8 +118,8 @@ export default function RegistrationForm() {
       // altering what gets submitted. The phone input holds a national-format
       // number, so it goes out as E.164.
       const res = await submitLead({
-        firstName: String(data.get('first_name') ?? ''),
-        lastName: String(data.get('last_name') ?? ''),
+        firstName: String(data.get('firstName') ?? ''),
+        lastName: String(data.get('lastName') ?? ''),
         email: String(data.get('email') ?? ''),
         phone: phoneE164(),
       })
@@ -154,9 +161,20 @@ export default function RegistrationForm() {
 
   return (
     <form id="regForm" ref={formRef} onSubmit={handleSubmit} noValidate>
+      {/* Honeypot. Off-screen, out of the tab order, hidden from assistive
+          tech - a person never encounters it, a bot filling every input does. */}
+      <input
+        type="text"
+        id="company"
+        name="company"
+        className="hp-field"
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden="true"
+      />
       <div className="field-row">
-        {renderField('first_name')}
-        {renderField('last_name')}
+        {renderField('firstName')}
+        {renderField('lastName')}
       </div>
 
       {/* Email and phone share a row, matching the name row above. The phone
@@ -190,6 +208,7 @@ export default function RegistrationForm() {
       <label className="consent">
         <input
           type="checkbox"
+          id="agree"
           name="agree"
           checked={agreed}
           onChange={(e) => {
