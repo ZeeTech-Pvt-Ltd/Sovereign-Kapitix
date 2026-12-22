@@ -34,7 +34,7 @@ const CONTACT_CTA = 'Create my free account'
 // ---------------------------------------------------------
 export const feesPage = {
   eyebrow: 'Fees',
-  title: 'Sovereign Kapitix Fees and ',
+  title: 'Sovereign Kapitix Fees And ',
   titleMark: 'Minimum Deposit Explained',
   intro:
     'Hidden fees are the top reason traders lose trust in a platform. This page lists every cost of using Sovereign Kapitix in plain English: what you pay, what you do not pay, and the costs that depend on how you trade. Read it before you deposit so there are no surprises later.',
@@ -42,7 +42,7 @@ export const feesPage = {
     `Sovereign Kapitix has a ${MIN_DEPOSIT} minimum deposit, free registration, no monthly subscription and no platform commission. The main ongoing cost is the broker spread on each trade. Deposit and withdrawal fees, if any, are confirmed by your account manager before you deposit.`,
 
   glance: {
-    title: 'Sovereign Kapitix Fees at a Glance',
+    title: 'Sovereign Kapitix Fees At A Glance',
     rows: [
       { k: 'Registration', v: 'Free' },
       { k: 'Monthly Subscription', v: 'None' },
@@ -77,7 +77,7 @@ export const feesPage = {
       `To trade with real money, you need a minimum deposit of ${MIN_DEPOSIT}. This is not a fee. It is trading capital that stays in your account, and you can withdraw your available balance at any time, subject to standard security checks.`,
       'Because it is trading capital, it is exposed to market risk once you start trading. Starting with the minimum lets you test the platform with a limited amount before deciding whether to add more.',
     ],
-    whyTitle: 'Why Start with the Minimum?',
+    whyTitle: 'Why Start With The Minimum?',
     why: [
       'You learn how signals, spreads and your risk settings behave with real money.',
       'You can make a small test withdrawal before committing more.',
@@ -104,7 +104,7 @@ export const feesPage = {
   },
 
   overnight: {
-    title: 'Overnight and Holding Costs',
+    title: 'Overnight And Holding Costs',
     body: [
       'Some leveraged positions held open past the daily market close may attract an overnight (swap) charge set by the broker. Whether this applies depends on the market and position type. Ask your account manager which of your chosen markets carry overnight costs, and check open positions regularly if you use automation.',
     ],
@@ -146,23 +146,23 @@ export const feesPage = {
     title: 'Sovereign Kapitix Fees: FAQs',
     items: [
       {
-        q: 'What Is the Sovereign Kapitix Minimum Deposit?',
+        q: 'What Is The Sovereign Kapitix Minimum Deposit?',
         a: `The minimum deposit is ${MIN_DEPOSIT}. It is trading capital that stays in your account, not a fee, and you can withdraw your available balance subject to standard security checks. Registration and the demo account are free, so you can test the platform before depositing anything.`,
       },
       {
-        q: 'Does Sovereign Kapitix Charge a Commission?',
+        q: 'Does Sovereign Kapitix Charge A Commission?',
         a: 'No. Sovereign Kapitix charges no platform commission, no subscription and no registration fee. Trades are executed through partnered, regulated brokers, which earn from the spread on each trade. The spread is the main ongoing cost of trading on the platform.',
       },
       {
-        q: 'Are There Withdrawal Fees on Sovereign Kapitix?',
+        q: 'Are There Withdrawal Fees On Sovereign Kapitix?',
         a: 'Any deposit or withdrawal fees are confirmed by your account manager before you make your first deposit, so you know the full cost upfront. Your own bank or payment provider may apply separate charges, such as currency conversion fees.',
       },
       {
-        q: 'How Long Does a Sovereign Kapitix Withdrawal Take?',
+        q: 'How Long Does A Sovereign Kapitix Withdrawal Take?',
         a: 'Withdrawals are typically processed within 1 business day after a standard security check, then returned to your original payment method. Your bank or payment provider may take extra time to show the funds. Two-factor authentication is required for every withdrawal.',
       },
       {
-        q: 'Is There an Inactivity Fee?',
+        q: 'Is There An Inactivity Fee?',
         a: 'Inactivity terms are listed in your account terms and explained by your account manager during onboarding. Check them before you deposit, especially if you plan to leave your account unused for long periods.',
       },
       {
@@ -174,7 +174,7 @@ export const feesPage = {
 
   smallPrint:
     `Available to verified Australian residents aged 18+. Trading involves risk of loss. Fees and charges are set out in full in our Terms of Use. This page is general information and does not take into account your objectives, financial situation or needs.`,
-  cta: { eyebrow: 'Transparent pricing from day one', title: 'Every Fee Confirmed Before You Deposit', body: 'Open a free account, test the AI signals on the demo, and get every fee confirmed by your account manager before you deposit.', cta: CONTACT_CTA },
+  cta: { eyebrow: 'Transparent Pricing From Day One', title: 'Every Fee Confirmed Before You Deposit', body: 'Open a free account, test the AI signals on the demo, and get every fee confirmed by your account manager before you deposit.', cta: CONTACT_CTA },
 }
 
 // ---------------------------------------------------------
@@ -203,7 +203,7 @@ export const faqGroups = [
         a: 'No. Sovereign Kapitix provides technology and general information only. Signals and content on the platform do not take into account your personal objectives, financial situation or needs. If you need personal advice, speak with a licensed financial adviser before trading.',
       },
       {
-        q: 'Is There a Sovereign Kapitix App?',
+        q: 'Is There A Sovereign Kapitix App?',
         a: 'There is nothing to download. Sovereign Kapitix runs in your web browser on desktop, tablet and mobile, and your settings sync across devices. For quick access on your phone, add the site to your home screen from your browser menu.',
       },
     ],
@@ -213,12 +213,12 @@ export const faqGroups = [
     title: 'Getting Started',
     items: [
       {
-        q: 'How Do I Sign Up for Sovereign Kapitix?',
+        q: 'How Do I Sign Up For Sovereign Kapitix?',
         a: 'Complete the short form on our sign-up page with your name, email and Australian mobile number. It takes about two minutes. You then receive a confirmation email, a call from your account manager, and access to the free demo account.',
         link: { text: 'Go to sign up.', href: '/register' },
       },
       {
-        q: 'Who Can Open an Account?',
+        q: 'Who Can Open An Account?',
         a: 'Sovereign Kapitix is available to Australian residents aged 18 and over. You need a valid email address, an Australian mobile number and an Australian driver licence or passport to complete identity verification. Accounts are not currently available outside Australia.',
       },
       {
@@ -226,21 +226,21 @@ export const faqGroups = [
         a: 'No. The platform suits beginners and experienced traders. Beginners get a dedicated account manager, a learning centre and a free demo account. Most new users start in manual mode on the demo and only use automation once they understand their risk settings.',
       },
       {
-        q: 'Is There a Demo Account?',
+        q: 'Is There A Demo Account?',
         a: 'Yes. Every new account includes a free demo account that runs the AI signals on live market data with virtual funds. Use it to learn the dashboard and judge the signals before you deposit real money. You can keep using it alongside your live account.',
       },
       {
-        q: 'Why Do I Need to Verify My Identity?',
+        q: 'Why Do I Need To Verify My Identity?',
         a: 'Identity verification (KYC) is required under Australia AML/CTF laws for platforms connected to financial trading. It confirms you are who you say you are, helps prevent fraud and money laundering, and protects your account. You verify once, using your driver licence or passport.',
       },
     ],
   },
   {
     id: 'fees',
-    title: 'Fees and Deposits',
+    title: 'Fees And Deposits',
     items: [
       {
-        q: 'What Is the Minimum Deposit?',
+        q: 'What Is The Minimum Deposit?',
         a: `The minimum deposit is ${MIN_DEPOSIT}. It stays in your account as trading capital, not a fee, and you can withdraw your available balance subject to standard security checks. You only need to deposit if you choose to trade with real money.`,
       },
       {
@@ -249,7 +249,7 @@ export const faqGroups = [
         link: { text: 'See the full breakdown on our Fees page.', href: '/fees' },
       },
       {
-        q: 'What Is a Spread?',
+        q: 'What Is A Spread?',
         a: 'A spread is the small difference between the buy and sell price of a market. It is how brokers earn on each trade. Spreads vary by market and can widen in volatile conditions, so frequent trading means more spread costs over time.',
       },
       {
@@ -271,14 +271,14 @@ export const faqGroups = [
         a: 'Withdrawals are typically processed within 1 business day after the security check. Your bank or payment provider may take extra time to show the funds in your account, depending on the payment method you used.',
       },
       {
-        q: 'Can I Withdraw at Any Time?',
+        q: 'Can I Withdraw At Any Time?',
         a: 'Yes. You can request a withdrawal of your available balance whenever you choose. Funds tied up in open trades become available once those positions are closed. There is no lock-in period and no penalty for leaving the platform.',
       },
     ],
   },
   {
     id: 'signals',
-    title: 'AI Signals and Trading',
+    title: 'AI Signals And Trading',
     items: [
       {
         q: 'How Does Sovereign Kapitix Work?',
@@ -298,14 +298,14 @@ export const faqGroups = [
         a: 'Yes. You can pause automation instantly with one click, switch to manual or signal-assisted mode, and change your risk settings whenever you like. Open positions stay visible on your dashboard so you can manage or close them yourself.',
       },
       {
-        q: 'Are the AI Signals Always Right?',
+        q: 'Are The AI Signals Always Right?',
         a: 'No. Signals are based on rules applied to market data and help you analyse markets faster, but no system can predict prices reliably. Some signals will lead to losing trades. Test them on the demo account and always use stop-losses and sensible trade sizes.',
       },
     ],
   },
   {
     id: 'security',
-    title: 'Safety and Security',
+    title: 'Safety And Security',
     items: [
       {
         q: 'How Is My Account Protected?',
@@ -316,17 +316,17 @@ export const faqGroups = [
         a: 'Your details are used to set up your account, verify your identity and contact you about your account. They are handled in line with our Privacy Policy. You can opt out of marketing messages at any time, and we will never ask for your password by phone or email.',
       },
       {
-        q: 'What Should I Do If I Spot a Suspicious Message?',
+        q: 'What Should I Do If I Spot A Suspicious Message?',
         a: 'Do not click any links or share any details. Sovereign Kapitix will never ask for your password, 2FA codes or full card number. Always sign in by typing sovereign-kapitix.net into your browser, and report the message to our support team.',
       },
     ],
   },
   {
     id: 'risks',
-    title: 'Risks and Tax',
+    title: 'Risks And Tax',
     items: [
       {
-        q: 'Can I Lose Money with Sovereign Kapitix?',
+        q: 'Can I Lose Money With Sovereign Kapitix?',
         a: 'Yes. Trading crypto, forex, shares and commodities carries risk, and leveraged products can magnify losses. You could lose some or all of your deposit. Only trade money you can afford to lose, start with the minimum, and read our Risk Disclosure.',
         link: { text: 'Read the Risk Disclosure.', href: '/disclosure' },
       },
@@ -339,7 +339,7 @@ export const faqGroups = [
         a: 'Automation reduces effort, not risk. It follows your rules exactly, but sudden news, low liquidity or price gaps can move markets past your stop-loss. Set your trade size and daily loss limit carefully, and check your open positions regularly.',
       },
       {
-        q: 'Do I Pay Tax on Trading Profits in Australia?',
+        q: 'Do I Pay Tax On Trading Profits In Australia?',
         a: 'Generally yes. Profits from crypto and other trading may be subject to capital gains tax or income tax, depending on your circumstances. Download your trade history from the dashboard and speak with a registered tax agent. The ATO website has guidance for traders.',
       },
       {
@@ -359,7 +359,7 @@ export const faqPage = {
   stillTitle: 'Still Have Questions?',
   stillBody:
     `Our support team is available by phone, email and live chat, ${SUPPORT_HOURS}, and every new account gets a dedicated account manager. Contact us, or create your free account and ask your account manager directly.`,
-  cta: { eyebrow: 'Ready to try Sovereign Kapitix?', title: 'Sign Up Free in About Two Minutes', body: 'Test the AI signals on the demo account before you deposit a cent.', cta: CONTACT_CTA },
+  cta: { eyebrow: 'Ready To Try Sovereign Kapitix?', title: 'Sign Up Free In About Two Minutes', body: 'Test the AI signals on the demo account before you deposit a cent.', cta: CONTACT_CTA },
 }
 
 // ---------------------------------------------------------
@@ -368,7 +368,7 @@ export const faqPage = {
 export const howPage = {
   eyebrow: 'How It Works',
   title: 'How Sovereign Kapitix Works: ',
-  titleMark: 'A Step-by-Step Guide',
+  titleMark: 'A Step-By-Step Guide',
   intro:
     'Sovereign Kapitix turns live market data into clear, AI-generated trade signals, and lets you decide how much of the trading you want to do yourself. This guide walks through exactly how Sovereign Kapitix works, from sign-up to your first trade, so you know what to expect before you register.',
   shortAnswer:
@@ -384,13 +384,13 @@ export const howPage = {
     { id: 'first-week', label: 'Your First Week' },
     { id: 'faq', label: 'FAQs' },
   ],
-  stepsTitle: 'Getting Started with Sovereign Kapitix in 6 Steps',
+  stepsTitle: 'Getting Started With Sovereign Kapitix In 6 Steps',
   stepsLead: 'Most Australians move from registration to their first live trade within a day. You can take as long as you like on the demo account first.',
   steps: [
     {
       no: '01',
       icon: 'user',
-      title: 'Register in About Two Minutes',
+      title: 'Register In About Two Minutes',
       text: 'Fill in the short form with your first name, last name, email and Australian mobile number. Registration is free and there is no subscription. Once you submit the form, you receive a confirmation email and a dedicated account manager is assigned to your account.',
     },
     {
@@ -402,19 +402,19 @@ export const howPage = {
     {
       no: '03',
       icon: 'gauge',
-      title: 'Test the Platform on the Free Demo Account',
+      title: 'Test The Platform On The Free Demo Account',
       text: 'The demo account runs the AI signals on live market data with virtual funds. Use it to learn the dashboard, see how signals look and track how they perform, all without risking money. We recommend several sessions on demo before you deposit.',
     },
     {
       no: '04',
       icon: 'wallet',
-      title: `Fund Your Account from ${MIN_DEPOSIT}`,
+      title: `Fund Your Account From ${MIN_DEPOSIT}`,
       text: 'When you are ready, deposit by card payment, bank transfer or e-wallet. Your account manager explains fees, broker spreads and how withdrawals work before you deposit. The deposit stays in your account as trading capital, not a fee.',
     },
     {
       no: '05',
       icon: 'candles',
-      title: 'Set Your Markets and Risk Limits',
+      title: 'Set Your Markets And Risk Limits',
       text: `Choose the markets you want covered across ${MARKETS} options in crypto, forex, shares and commodities. Then set your own maximum trade size, stop-loss level and daily loss limit. These settings control every trade, manual or automated.`,
     },
     {
@@ -469,7 +469,7 @@ export const howPage = {
   },
 
   money: {
-    title: 'How Deposits and Withdrawals Work',
+    title: 'How Deposits And Withdrawals Work',
     rows: [
       { k: 'Minimum Deposit', v: MIN_DEPOSIT },
       { k: 'Deposit Methods', v: 'Card payment, bank transfer, e-wallet' },
@@ -495,7 +495,7 @@ export const howPage = {
   },
 
   firstWeek: {
-    title: 'What to Expect in Your First Week',
+    title: 'What To Expect In Your First Week',
     rows: [
       { k: 'Day 1', v: 'Register, verify your identity and meet your account manager by phone' },
       { k: 'Days 1 to 3', v: 'Use the demo account daily. Note which signals you would have followed and how they turned out' },
@@ -513,19 +513,19 @@ export const howPage = {
         a: 'Sovereign Kapitix scans live market data with AI and generates trade signals showing the asset, direction, entry, stop-loss and take-profit. You can trade the signals manually, approve each suggested trade, or switch on automation within your own risk limits. Trades are executed through partnered, regulated brokers.',
       },
       {
-        q: 'Do I Need Trading Experience to Use Sovereign Kapitix?',
+        q: 'Do I Need Trading Experience To Use Sovereign Kapitix?',
         a: 'No. The platform is designed for beginners as well as experienced traders. You get a dedicated account manager, a learning centre and a free demo account to practise on live data. Most beginners start in manual mode and move to automation only once they understand their risk settings.',
       },
       {
-        q: 'Is There a Sovereign Kapitix Demo Account?',
+        q: 'Is There A Sovereign Kapitix Demo Account?',
         a: 'Yes. Every new account includes a free demo account that runs the AI signals on live market data with virtual funds. It lets you learn the dashboard and judge the signals before depositing real money. We recommend using it for several sessions first.',
       },
       {
-        q: 'How Long Does It Take to Start Trading?',
+        q: 'How Long Does It Take To Start Trading?',
         a: `Registration takes about two minutes and identity verification is usually quick. Most Australians can place their first live trade within a day. You can stay on the demo account for as long as you like before making your ${MIN_DEPOSIT} minimum deposit.`,
       },
       {
-        q: 'Can I Stop Automated Trading at Any Time?',
+        q: 'Can I Stop Automated Trading At Any Time?',
         a: 'Yes. You can pause automation instantly with one click, switch to manual or signal-assisted mode, and change your risk settings whenever you like. Open positions stay visible on your dashboard so you can manage or close them yourself.',
       },
       {
@@ -535,7 +535,7 @@ export const howPage = {
     ],
   },
 
-  cta: { eyebrow: 'Ready to see how it works for you?', title: 'Try It on the Free Demo First', body: 'Create a free account in about two minutes and test the AI signals on the demo account before you deposit a cent.', cta: 'Try the free demo' },
+  cta: { eyebrow: 'Ready To See How It Works For You?', title: 'Try It On The Free Demo First', body: 'Create a free account in about two minutes and test the AI signals on the demo account before you deposit a cent.', cta: 'Try the free demo' },
 }
 
 // ---------------------------------------------------------
@@ -577,7 +577,7 @@ export const registerPage = {
     link: { text: 'Want the full picture first? Read How It Works.', href: '/how-it-works' },
   },
   need: {
-    title: 'What You Need to Register',
+    title: 'What You Need To Register',
     items: [
       'To be an Australian resident aged 18 or over',
       'A valid email address',
@@ -586,7 +586,7 @@ export const registerPage = {
     ],
   },
   why: {
-    title: 'Why Open a Sovereign Kapitix Account?',
+    title: 'Why Open A Sovereign Kapitix Account?',
     items: [
       { k: 'Try Before You Deposit', v: 'The free demo account runs the AI signals on live market data, so you can judge them with no money at risk' },
       { k: 'Trade Your Way', v: 'Follow signals manually, approve each suggested trade, or switch on automation inside your own risk limits' },
@@ -604,7 +604,7 @@ export const registerPage = {
     title: 'Sovereign Kapitix Sign Up: FAQs',
     items: [
       {
-        q: 'Is It Free to Sign Up for Sovereign Kapitix?',
+        q: 'Is It Free To Sign Up For Sovereign Kapitix?',
         a: `Yes. Registration is free, there is no subscription and the demo account costs nothing. You only need to deposit, from a minimum of ${MIN_DEPOSIT}, if you decide to trade with real money. There is no obligation to deposit after signing up.`,
       },
       {
@@ -612,19 +612,19 @@ export const registerPage = {
         a: 'The sign-up form takes about two minutes. Identity verification is completed afterwards with your driver licence or passport and is usually quick. You can use the free demo account while your verification is being processed.',
       },
       {
-        q: 'Why Does Sovereign Kapitix Ask for My Phone Number?',
+        q: 'Why Does Sovereign Kapitix Ask For My Phone Number?',
         a: 'Your account manager uses it to welcome you, help you set up your account and explain fees and risk settings. It is also used for account security. You can choose how you prefer to be contacted and opt out of marketing at any time.',
       },
       {
-        q: 'Do I Have to Deposit Money After Registering?',
+        q: 'Do I Have To Deposit Money After Registering?',
         a: `No. Registering does not commit you to anything. Use the free demo account for as long as you like. If you decide to trade with real money later, the minimum deposit is ${MIN_DEPOSIT} by card, bank transfer or e-wallet.`,
       },
       {
-        q: 'Can I Register from Outside Australia?',
+        q: 'Can I Register From Outside Australia?',
         a: 'Not at the moment. Sovereign Kapitix is available only to verified Australian residents aged 18 and over. You need an Australian mobile number and a valid Australian driver licence or passport to complete verification.',
       },
       {
-        q: 'I Already Have an Account. How Do I Log In?',
+        q: 'I Already Have An Account. How Do I Log In?',
         a: `Use the login link sent in your welcome email. If you cannot find it, contact our support team by phone, email or live chat, ${SUPPORT_HOURS}, and they will help you access your account.`,
         link: { text: 'Contact support.', href: '/contact' },
       },
@@ -639,7 +639,7 @@ export const registerPage = {
     micro:
       'By registering you agree to our Terms of Use and Privacy Policy. Trading involves risk of loss. Read the risk disclosure.',
   },
-  cta: { eyebrow: 'Ready when you are', title: 'Open Your Account and Start Trading Today', body: `Registration is free, it takes about two minutes, and the minimum deposit is ${MIN_DEPOSIT}.`, cta: CONTACT_CTA },
+  cta: { eyebrow: 'Ready When You Are', title: 'Open Your Account And Start Trading Today', body: `Registration is free, it takes about two minutes, and the minimum deposit is ${MIN_DEPOSIT}.`, cta: CONTACT_CTA },
 }
 
 // ---------------------------------------------------------
@@ -648,7 +648,7 @@ export const registerPage = {
 export const reviewPage = {
   eyebrow: 'Sovereign Kapitix Review',
   title: 'Sovereign Kapitix Review 2026: ',
-  titleMark: 'Is It Legit and Worth Trying?',
+  titleMark: 'Is It Legit And Worth Trying?',
   intro:
     'Searching "Sovereign Kapitix review" before you sign up is the right move. This page gives you a straight answer: what the platform does, what it costs, how your account is protected, where it falls short, and who it suits. It is published by the Sovereign Kapitix team, so we have kept it factual and included the downsides too.',
   disclosure:
@@ -660,7 +660,7 @@ export const reviewPage = {
   },
 
   glance: {
-    title: 'Sovereign Kapitix at a Glance',
+    title: 'Sovereign Kapitix At A Glance',
     rows: [
       { k: 'Platform Type', v: 'Browser-based AI trading platform' },
       { k: 'Core Technology', v: 'AI-assisted market scanning and signals' },
@@ -703,7 +703,7 @@ export const reviewPage = {
 
   prosCons: {
     title: 'Sovereign Kapitix Pros ',
-    titleMark: 'and Cons',
+    titleMark: 'And Cons',
     pros: [
       `Low ${MIN_DEPOSIT} minimum deposit and free registration`,
       'Free demo account to test signals before risking money',
@@ -727,7 +727,7 @@ export const reviewPage = {
 
   costs: {
     title: 'Sovereign Kapitix Fees ',
-    titleMark: 'and Minimum Deposit',
+    titleMark: 'And Minimum Deposit',
     body: [
       `The minimum deposit is ${MIN_DEPOSIT}. This is trading capital in your account, not a fee, and you can withdraw your available balance subject to standard security checks.`,
       'There is no registration fee, no monthly subscription and no platform commission. The cost that matters is the broker spread: the small difference between buy and sell prices, charged on every trade. More trades mean more spread costs, so factor this into any return expectations. Deposit and withdrawal fees, if any, are confirmed by your account manager before you deposit.',
@@ -750,9 +750,9 @@ export const reviewPage = {
 
   legit: {
     title: 'Is Sovereign Kapitix ',
-    titleMark: 'Legit and Safe?',
+    titleMark: 'Legit And Safe?',
     lead: 'Sovereign Kapitix is a real, functioning platform, not a "send us money and wait" scheme. Here is what supports that, and what you should still check yourself.',
-    inPlaceTitle: 'What Is in Place',
+    inPlaceTitle: 'What Is In Place',
     inPlace: [
       { k: 'Regulated Execution', v: 'Trades run through partnered, regulated brokers, not an unnamed party' },
       { k: 'Identity Checks', v: 'Every account passes KYC and AML/CTF verification before trading' },
@@ -778,7 +778,7 @@ export const reviewPage = {
       'Busy professionals who prefer rules-based automation over watching charts',
       'Experienced traders who want AI signals as a second opinion',
     ],
-    noTitle: 'Not a Good Fit',
+    noTitle: 'Not A Good Fit',
     no: [
       'Anyone expecting guaranteed or steady returns',
       'Anyone who cannot afford to lose the money they deposit',
@@ -787,7 +787,7 @@ export const reviewPage = {
   },
 
   mistakes: {
-    title: '5 Mistakes to Avoid on Sovereign Kapitix',
+    title: '5 Mistakes To Avoid On Sovereign Kapitix',
     items: [
       { k: 'Skipping the Demo Account', v: 'Learn the dashboard and signals without real money first' },
       { k: 'Depositing Far Above the Minimum Straight Away', v: `Start at ${MIN_DEPOSIT} and scale only once you understand the platform` },
@@ -813,11 +813,11 @@ export const reviewPage = {
     title: 'Sovereign Kapitix Review FAQs',
     items: [
       {
-        q: 'Is Sovereign Kapitix a Scam or Legit?',
+        q: 'Is Sovereign Kapitix A Scam Or Legit?',
         a: 'Sovereign Kapitix is a legitimate, working platform. Accounts pass KYC checks, logins and withdrawals use two-factor authentication, and trades are executed through partnered, regulated brokers. As with any trading platform, start with the demo account and the minimum deposit, and make a small test withdrawal before adding more funds.',
       },
       {
-        q: 'What Is the Sovereign Kapitix Minimum Deposit?',
+        q: 'What Is The Sovereign Kapitix Minimum Deposit?',
         a: `The minimum deposit is ${MIN_DEPOSIT}. Registration is free and there is no monthly subscription. The deposit stays in your account as trading capital, not a fee, so you can withdraw your available balance subject to standard security checks. We recommend starting with the minimum while you learn the platform.`,
       },
       {
@@ -825,7 +825,7 @@ export const reviewPage = {
         a: 'Sovereign Kapitix charges no registration fee, no subscription and no platform commission. Broker spreads apply on every trade, which is the main ongoing cost. Any deposit or withdrawal fees are confirmed by your account manager before you deposit, so there are no surprises later.',
       },
       {
-        q: 'Can I Make Money with Sovereign Kapitix?',
+        q: 'Can I Make Money With Sovereign Kapitix?',
         a: 'You can make or lose money. AI signals help you analyse markets faster, but no system predicts prices reliably, and no platform can guarantee profits. Results depend on market conditions, your risk settings and how much you trade. Only trade money you can afford to lose.',
       },
       {
@@ -833,7 +833,7 @@ export const reviewPage = {
         a: 'Withdrawals are typically processed within 1 business day after a standard security check. Funds return to your original payment method. Two-factor authentication is required for every withdrawal request, which helps protect your account from unauthorised access.',
       },
       {
-        q: 'Is There a Sovereign Kapitix App?',
+        q: 'Is There A Sovereign Kapitix App?',
         a: 'Sovereign Kapitix runs in your web browser on desktop, tablet and mobile, so there is nothing to download. Your account, positions and settings stay in sync across devices. Simply sign in from any modern browser.',
       },
     ],
@@ -848,5 +848,5 @@ export const reviewPage = {
     ],
   },
 
-  cta: { eyebrow: 'See it for yourself, risk-free', title: 'Start with the Free Demo', body: 'Create a free account in about two minutes and test the AI signals on the demo account before you deposit a cent.', cta: 'Start with the free demo' },
+  cta: { eyebrow: 'See It For Yourself, Risk-Free', title: 'Start With The Free Demo', body: 'Create a free account in about two minutes and test the AI signals on the demo account before you deposit a cent.', cta: 'Start with the free demo' },
 }

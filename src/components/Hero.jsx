@@ -28,7 +28,7 @@ export default function Hero() {
           <div className="form-ring"></div>
 
           <div className="reg-card">
-            <h2>Open your account in 2 minutes</h2>
+            <h2>Open Your Account In 2 Minutes</h2>
             <p className="sub">No fee to register. A local account manager will call to walk you through setup.</p>
             <RegistrationForm />
           </div>

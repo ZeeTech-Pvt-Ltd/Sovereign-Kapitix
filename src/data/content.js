@@ -38,9 +38,9 @@ export const nav = [
 ]
 
 export const hero = {
-  eyebrow: 'AI-assisted trading for Australian residents',
+  eyebrow: 'AI-Assisted Trading For Australian Residents',
   title: 'Sovereign Kapitix ',
-  titleMark: 'AI Trading Platform for Australia',
+  titleMark: 'AI Trading Platform For Australia',
   lead: `Sovereign Kapitix brings AI-generated market signals and optional automated trading for crypto, forex, shares and commodities into one browser-based account. Start from ${MIN_DEPOSIT}, keep full control of your settings, and withdraw when you choose.`,
   checks: [
     `AI signals across ${MARKETS} markets, monitored around the clock`,
@@ -94,9 +94,9 @@ export const whatis = {
   // than the full sentences the first pass used.
   items: [
     { icon: 'bot', title: 'AI-Powered Analysis', text: 'Scans price, volume and momentum, so you do not watch charts all day.' },
-    { icon: 'user', title: 'Manual or Automated', text: 'Trade each signal yourself, or let automation run inside your limits.' },
+    { icon: 'user', title: 'Manual Or Automated', text: 'Trade each signal yourself, or let automation run inside your limits.' },
     { icon: 'gauge', title: 'One Clear Dashboard', text: 'Positions, closed trades and your balance at a glance.' },
-    { icon: 'wallet', title: 'Low Barrier to Entry', text: `Start from ${MIN_DEPOSIT}. No registration fee and no platform commission.` },
+    { icon: 'wallet', title: 'Low Barrier To Entry', text: `Start from ${MIN_DEPOSIT}. No registration fee and no platform commission.` },
   ],
   // Three plain phrases, as on the reference block, with no heading and no
   // numbering above them. Each carries its own icon.
@@ -111,7 +111,7 @@ export const whatis = {
 export const stepsHead = {
   eyebrow: 'How It Works',
   title: 'How Sovereign Kapitix Works ',
-  titleMark: 'in 3 Steps',
+  titleMark: 'In 3 Steps',
   lead: 'Most Australians go from registration to their first trade in under a day.',
 }
 
@@ -119,14 +119,14 @@ export const steps = [
   {
     no: 'STEP 1',
     icon: 'user',
-    title: 'Register and Verify Your Identity',
+    title: 'Register And Verify Your Identity',
     text: 'Fill in the short form with your name, email and Australian mobile number. You will then complete a standard KYC check with your driver licence or passport. This is a legal requirement under Australia AML/CTF rules and protects your account.',
     cta: 'Start now',
   },
   {
     no: 'STEP 2',
     icon: 'wallet',
-    title: `Fund Your Account from ${MIN_DEPOSIT}`,
+    title: `Fund Your Account From ${MIN_DEPOSIT}`,
     text: 'Deposit by card payment, bank transfer or e-wallet. Your account manager will explain fees, risk settings and how withdrawals work before you place any trade.',
     cta: 'Deposit now',
     green: true,
@@ -142,7 +142,7 @@ export const steps = [
 
 export const featuresHead = {
   eyebrow: 'Features',
-  title: 'Features of the Sovereign Kapitix ',
+  title: 'Features Of The Sovereign Kapitix ',
   titleMark: 'AI Trading Platform',
   lead: 'Every feature is built around one goal: helping you make clearer trading decisions with less screen time.',
 }
@@ -172,7 +172,7 @@ export const features = [
   },
   {
     icon: 'chart',
-    title: 'Works on Any Device',
+    title: 'Works On Any Device',
     text: 'Sovereign Kapitix runs in your browser on desktop, tablet and mobile. Nothing to install, and your settings sync across devices.',
   },
   {
@@ -192,9 +192,9 @@ export const features = [
 // page" and asks for checkable facts only - so it describes how the platform is
 // set up, not what it promises.
 export const legit = {
-  eyebrow: 'Is Sovereign Kapitix legit?',
+  eyebrow: 'Is Sovereign Kapitix Legit?',
   title: 'Security, Regulation ',
-  titleMark: 'and How It Works',
+  titleMark: 'And How It Works',
   lead: 'This section answers the question Australians search before they register. Every point below is something you can check yourself.',
   setupTitle: 'How Sovereign Kapitix Is Set Up',
   setup: [
@@ -220,7 +220,7 @@ export const legit = {
 export const feesTable = {
   eyebrow: 'Fees',
   title: 'Sovereign Kapitix Fees ',
-  titleMark: 'and Platform at a Glance',
+  titleMark: 'And Platform At A Glance',
   lead: `Registration is free, the minimum deposit is ${MIN_DEPOSIT}, and every fee is listed below before you trade.`,
   rows: [
     { k: 'Minimum Deposit', v: MIN_DEPOSIT },
@@ -259,8 +259,8 @@ export const markets = {
 }
 
 export const risks = {
-  eyebrow: 'The honest risks',
-  title: 'What to Expect from ',
+  eyebrow: 'The Honest Risks',
+  title: 'What To Expect From ',
   titleMark: 'AI Trading',
   lead: 'AI signals can help you act faster and more consistently, but they cannot predict markets and they do not remove risk.',
   items: [
@@ -280,7 +280,7 @@ export const faq = [
     link: { text: 'Read our full review.', href: '/sovereign-kapitix-review' },
   },
   {
-    q: 'How Much Do I Need to Start?',
+    q: 'How Much Do I Need To Start?',
     a: `The minimum deposit is ${MIN_DEPOSIT}. Registration is free and there is no monthly subscription. We recommend starting with the minimum, testing the AI signals for a few weeks, and only increasing your balance once you understand how the platform and the markets behave.`,
   },
   {
@@ -300,14 +300,14 @@ export const faq = [
     a: 'Not at the moment. The platform is available only to verified Australian residents aged 18 and over. You will need an Australian mobile number and a valid Australian driver licence or passport to complete identity verification.',
   },
   {
-    q: 'Do I Pay Tax on Trading Profits in Australia?',
+    q: 'Do I Pay Tax On Trading Profits In Australia?',
     a: 'Generally yes. Profits from crypto and other trading may be subject to capital gains tax or income tax, depending on your situation. Download your trade history from the dashboard and speak with a registered tax agent.',
   },
 ]
 
 export const finalCta = {
-  eyebrow: 'Get started',
-  title: 'Ready to Try ',
+  eyebrow: 'Get Started',
+  title: 'Ready To Try ',
   titleMark: 'AI-Assisted Trading?',
   body: 'Open a free Sovereign Kapitix account in about two minutes. Your account manager will walk you through fees, risk settings and your first signal before you deposit a cent.',
   cta: 'Create my free account',

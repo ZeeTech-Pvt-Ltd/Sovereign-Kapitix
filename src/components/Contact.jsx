@@ -69,7 +69,7 @@ export default function Contact() {
         <div className="container ct-hero-inner reveal">
           <span className="eyebrow">Contact Us</span>
           <h1 className="h1">
-            We&rsquo;d love to <mark>hear from you</mark>
+            We&rsquo;d Love To <mark>Hear From You</mark>
           </h1>
           <p className="lead">
             Have a question about Sovereign Kapitix, your account, or automated trading? Our team is available around the
@@ -83,7 +83,7 @@ export default function Contact() {
         <div className="container ct-grid">
           <div className="ct-info reveal">
             <span className="eyebrow">Get in touch</span>
-            <h2 className="h2">How to reach us</h2>
+            <h2 className="h2">How To Reach Us</h2>
             <p className="lead">
               Pick whichever channel works best for you - email, or the message form on this page.
             </p>
@@ -103,7 +103,7 @@ export default function Contact() {
           </div>
 
           <div className="ct-form-card reveal">
-            <h3>Register your interest</h3>
+            <h3>Register Your Interest</h3>
             <p className="ct-form-sub">Fill in your details and our team will be in touch to get you started.</p>
 
             <form className="ct-form" onSubmit={onSubmit}>
@@ -148,7 +148,7 @@ export default function Contact() {
 
       <CtaBanner
         eyebrow="Explore trading opportunities"
-        title="Register now and our team will be in touch"
+        title="Register Now And Our Team Will Be In Touch"
         text="Open your Sovereign Kapitix account in minutes and put automated AI trading to work - with support available 24/5."
         cta="Register Now"
       />

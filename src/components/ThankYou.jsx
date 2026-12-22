@@ -7,7 +7,7 @@ export default function ThankYou() {
         <span className="ty-badge"><Check size={30} /></span>
         <span className="eyebrow">Registration Successful</span>
         <h1 className="h1">
-          Thank you for <mark>registering</mark>
+          Thank You For <mark>Registering</mark>
         </h1>
         <p className="lead">
           Your application has been received. Our team will review your details and contact you shortly to activate
@@ -24,26 +24,26 @@ export default function ThankYou() {
         </div>
 
         <div className="ty-next">
-          <h2>What happens next?</h2>
+          <h2>What Happens Next?</h2>
           <div className="ty-steps">
             <div className="ty-step">
               <span>1</span>
               <div>
-                <h3>We review your application</h3>
+                <h3>We Review Your Application</h3>
                 <p>Our onboarding team checks your registration details.</p>
               </div>
             </div>
             <div className="ty-step">
               <span>2</span>
               <div>
-                <h3>We reach out to you</h3>
+                <h3>We Reach Out To You</h3>
                 <p>A team member contacts you to confirm your account and next steps.</p>
               </div>
             </div>
             <div className="ty-step">
               <span>3</span>
               <div>
-                <h3>Start trading with AI</h3>
+                <h3>Start Trading With AI</h3>
                 <p>Once verified, your account is activated and you can begin automated trading.</p>
               </div>
             </div>

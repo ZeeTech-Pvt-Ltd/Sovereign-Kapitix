@@ -52,7 +52,7 @@ export const signals = {
 }
 
 export const comparison = {
-  title: 'Trading With vs Without ',
+  title: 'Trading With Vs Without ',
   titleMark: 'Sovereign Kapitix',
   leftTitle: 'Trading Alone',
   rightTitle: 'Trading With Sovereign Kapitix',
@@ -187,7 +187,7 @@ export const faq = [
 ]
 
 export const finalCta = {
-  title: 'Make Your Next Trade a ',
+  title: 'Make Your Next Trade A ',
   titleMark: 'Smarter One',
   body: 'Join Sovereign Kapitix and start receiving clear, explained trade ideas, with full control over every decision you make.',
   cta: 'Start Free Now',
