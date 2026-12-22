@@ -13,6 +13,8 @@ export default function WhatIsKapitix() {
           <div className="whatis-figure reveal">
             <img
               src="/what-is-trading.webp"
+              srcSet="/what-is-trading-480.webp 480w, /what-is-trading-800.webp 800w, /what-is-trading.webp 1152w"
+              sizes="(max-width: 1024px) calc(100vw - 2rem), 400px"
               alt="A Bitcoin and Australian dollar price chart on a desktop monitor, with an order book and a portfolio panel beside it"
               width="1152"
               height="928"

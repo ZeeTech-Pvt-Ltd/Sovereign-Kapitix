@@ -118,6 +118,8 @@ export default function About() {
             <img
               className="about-hero-img"
               src="/about-us-hero.webp"
+              srcSet="/about-us-hero-640.webp 640w, /about-us-hero-1200.webp 1200w, /about-us-hero.webp 2128w"
+              sizes="(max-width: 1024px) calc(100vw - 2rem), 560px"
               alt="The Sovereign Kapitix trading workspace, showing a Bitcoin price chart, a buy and sell panel and the account sidebar"
               width="2128"
               height="1606"

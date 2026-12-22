@@ -11,7 +11,7 @@
 // All three have to be changed together.
 export default function Logo({ onDark = false }) {
   return (
-    <a className="logo" href="/" aria-label="Sovereign Kapitix home">
+    <a className="logo" href="/" aria-label="SK Sovereign Kapitix home">
       <span className={`logo-mark ${onDark ? 'on-dark' : ''}`}>
         <span className="logo-hex" aria-hidden="true"></span>
         <span className="logo-initials">SK</span>

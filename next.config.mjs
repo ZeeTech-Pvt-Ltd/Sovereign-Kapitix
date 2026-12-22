@@ -1,5 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Inline the stylesheet into the HTML. The single 11KB CSS chunk was the
+  // only render-blocking request on every page, and the whole of the network
+  // dependency chain the PageSpeed report flagged.
+  experimental: { inlineCss: true },
   // The redirects below are the six that lived in vercel.json, moved here so
   // they sit next to the routes they describe and are exercised by `next dev`
   // and `next start` rather than only on Vercel.

@@ -91,7 +91,7 @@ export default function PhoneNumberInput({
         onClick={() => setOpen(!open)}
         aria-expanded={open}
         aria-haspopup="listbox"
-        aria-label={`Selected country ${sel[1]} (+${sel[2]})`}
+        aria-label={`${sel[1]} +${sel[2]}, selected country`}
       >
         <img className="cp-flag" src={flagSrc(sel[0])} alt={sel[1]} width="20" height="15" />
         <span className="cp-dial">+{sel[2]}</span>
